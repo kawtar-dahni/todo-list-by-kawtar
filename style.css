@@ -1,0 +1,94 @@
+body {
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    padding: 20px 0;
+    background-color: #4CAF50;
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+form {
+    text-align: center;
+    margin-top: 30px;
+}
+
+input[type="text"] {
+    padding: 8px;
+    width: 80%;
+    margin-top: 10px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+ul li {
+    cursor: pointer;
+    padding: 10px;
+    position: relative;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    transition: background-color 0.3s ease;
+}
+
+ul li:hover {
+    background-color: #f1f1f1;
+}
+
+.close {
+    position: absolute;
+    right: 10px;
+    color: #f44336;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close:hover {
+    color: #d32f2f;
+}
+
+.checked {
+    text-decoration: line-through;
+    color: gray;
+}
+
+fieldset {
+    border: 2px solid #4CAF50;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #ffffff;
+}
+
+legend {
+    font-weight: bold;
+    color: #4CAF50;
+}
